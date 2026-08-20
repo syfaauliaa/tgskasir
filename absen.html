@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absen & Rekap Bendahara</title>
+    <!-- Mengambil Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Header Styling */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #edf2f7;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            color: #2d3748;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            color: #718096;
+            font-size: 14px;
+        }
+
+        /* Info Section */
+        .info-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #4a5568;
+        }
+
+        .info-section div span {
+            font-weight: 600;
+            color: #2b6cb0;
+        }
+
+        /* Table Styling */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #edf2f7;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #2f855a;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f8fafc;
+        }
+
+        /* Badge Status Kehadiran */
+        .badge {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        .badge-hadir {
+            background-color: #c6f6d5;
+            color: #22543d;
+        }
+
+        .badge-izin {
+            background-color: #feebc8;
+            color: #744210;
+        }
+
+        .badge-alpa {
+            background-color: #fed7d7;
+            color: #742a2a;
+        }
+
+        /* Footer / Action Button */
+        .footer-action {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-print {
+            background-color: #4a5568;
+            color: white;
+        }
+
+        .btn-print:hover {
+            background-color: #2d3748;
+        }
+
+        .btn-save {
+            background-color: #319795;
+            color: white;
+        }
+
+        .btn-save:hover {
+            background-color: #285e61;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>📋 Absensi & Rekap Kas Bendahara</h1>
+            <p>Periode Bulan: Agustus 2026</p>
+        </div>
+
+        <!-- Info Tambahan -->
+        <div class="info-section">
+            <div>Agenda: <span>Rapat Rutin & Penarikan Kas Mingguan</span></div>
+            <div>Tanggal: <span>19 Agustus 2026</span></div>
+        </div>
+
+        <!-- Tabel Absensi -->
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Anggota</th>
+                        <th>Status Kehadiran</th>
+                        <th>Status Kas</th>
+                        <th>Keterangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ahmad Fauzi</td>
+                        <td><span class="badge badge-hadir">Hadir</span></td>
+                        <td>Lunas (Rp 20.000)</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Siti Rahma</td>
+                        <td><span class="badge badge-hadir">Hadir</span></td>
+                        <td>Lunas (Rp 20.000)</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Budi Santoso</td>
+                        <td><span class="badge badge-izin">Izin</span></td>
+                        <td>Belum Bayar</td>
+                        <td>Acara Keluarga</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Dewi Lestari</td>
+                        <td><span class="badge badge-alpa">Alpa</span></td>
+                        <td>Belum Bayar</td>
+                        <td>Tanpa Keterangan</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Reza Pratama</td>
+                        <td><span class="badge badge-hadir">Hadir</span></td>
+                        <td>Lunas (Rp 20.000)</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Tombol Aksi -->
+        <div class="footer-action">
+            <button class="btn btn-print" onclick="window.print()">Cetak / Simpan PDF</button>
+            <button class="btn btn-save" onclick="alert('Data berhasil disimpan!')">Simpan Data</button>
+        </div>
+    </div>
+
+</body>
+</html>
